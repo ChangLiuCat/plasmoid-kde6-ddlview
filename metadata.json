@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Id": "org.kde.deadlinecountdown",
+        "Name": "Deadline Countdown",
+        "Description": "A menu bar countdown timer for conference and submission deadlines.",
+        "Icon": "appointment-new",
+        "Category": "Utilities",
+        "Version": "1.0",
+        "Website": "https://github.com/yourusername",
+        "Authors": [
+            {
+                "Name": "Your Name"
+            }
+        ],
+        "EnabledByDefault": true,
+        "License": "GPL-2.0+"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
